@@ -62,7 +62,8 @@ async function* pages(response) {
   }
 }
 
-async function follow(key, session, turn, after, seconds, emit) {
+async function follow(key, session, turn, cursor, seconds, emit) {
+  let after = cursor;
   const end = Date.now() + seconds * 1000;
   const path = "/remote/sessions/" + session;
   const open = new Set();

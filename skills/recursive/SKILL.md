@@ -1,9 +1,9 @@
 ---
 name: recursive
-description: Delegate any authorized goal to an Allocate Recursive cloud agent. Use when asked to work through Allocate or Recursive, use RecursiveDB with a cloud agent, follow or steer a session, or propose a correction for review.
+description: Use Allocate Skill Kernel to delegate any authorized goal to a Recursive cloud agent. Use when asked to work through Allocate or Recursive, use RecursiveDB with a cloud agent, follow or steer a session, or propose a correction for review.
 ---
 
-# Recursive
+# Skill Kernel for Recursive cloud agents
 
 Preserve the user's goal, constraints, permissions and definition of done. Choose the approach. Use cloud work only when the user or project policy authorizes it.
 
@@ -28,7 +28,7 @@ Use `node scripts/recursive.mjs` with these commands. Pass text on stdin.
 
 Relay useful progress. Treat deltas as provisional. Follow the matching turn to settlement. After a lost response, resume or retry the identical write with its original `--request-id`. Never duplicate work.
 
-Exit 2 means resume watching, 3 needs a human, and 4 means a limit was reached. Relay questions and choices. For a user's reply, use `answer SESSION --question REQUEST_ID` with a JSON array of answers on stdin. Leave secrets and approvals to the authorized person in Allocate.
+Exit 2 means resume watching, 3 needs a human, and 4 means a limit was reached. Relay questions and choices. Once the turn settles, submit the user's reply with `answer SESSION --question REQUEST_ID` with a JSON array of answers on stdin. Leave secrets and approvals to the authorized person in Allocate.
 
 ## Verify and learn
 
@@ -38,4 +38,4 @@ Workspace policy controls recording. Only when asked, submit the exact approved 
 
 ## Direct HTTP
 
-Use Bearer auth at `https://api.allocate.network/v1/remote`. Check `GET /targets`, then `POST /sessions` with `{"message":"<brief>"}` and a unique `Idempotency-Key`. Save `session.id` and `session.turn`. Follow `GET /sessions/{id}/events?after=0&wait=20` using `next` even on empty pages. Pause on unresolved `request.opened`. Finish on `turn.settled`. [Full protocol](https://raw.githubusercontent.com/allocate-inference/skills/main/skills/recursive/references/http.md).
+Use Bearer auth at `https://api.allocate.network/v1/remote`. Check `GET /targets`, then `POST /sessions` with `{"message":"<brief>"}` and a unique `Idempotency-Key`. Save `session.id` and `session.turn` (use `originalTurn` on replay). Follow `GET /sessions/{id}/events?after=0&wait=20` using `next` even on empty pages. Pause on unresolved `request.opened`. Finish on `turn.settled`. [Full protocol](https://allocate.network/skill/recursive/references/http.md).

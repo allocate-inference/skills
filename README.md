@@ -1,8 +1,8 @@
-# Recursive for your agent
+# Skill Kernel for Recursive cloud agents
 
 Bring Allocate cloud agents into the tool you already use. Give your agent a goal in your own words. It can delegate work, stream progress, answer ordinary questions with your input and verify what comes back. Every new cloud turn checks your organization's RecursiveDB for approved guidance.
 
-[Connect your agent](#connect) · [Read the skill](skills/recursive/SKILL.md) · [HTTP reference](skills/recursive/references/http.md) · [How RecursiveDB works](https://allocate.network/docs/recursivedb)
+[Interactive setup](https://allocate.network/skill-kernel) · [Connect your agent](#connect) · [Read the skill](skills/recursive/SKILL.md) · [HTTP reference](skills/recursive/references/http.md) · [How RecursiveDB works](https://allocate.network/docs/recursivedb)
 
 ## Install
 

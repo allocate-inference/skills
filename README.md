@@ -22,7 +22,7 @@ npx skills add allocate-inference/skills --skill recursive
 
 ## Connect
 
-Set `ALLOCATE_API_KEY` in your host's secret store. Use a key scoped to the intended agent where possible. Personal organization keys also work. Keys restricted by workspace, database or spending limits cannot start remote sessions. Keep your existing controls and never paste a key into a conversation.
+Set `ALLOCATE_API_KEY` in your host's secret store. Choose **API and models** or a key for the intended agent. Keep your spend cap. Database-only and workspace-restricted keys cannot start sessions. Never paste a key into a conversation.
 
 With Node 20+ installed, run the following from the installed skill directory.
 
@@ -30,7 +30,7 @@ With Node 20+ installed, run the following from the installed skill directory.
 node scripts/recursive.mjs targets
 ```
 
-This checks available agents, account limits and the RecursiveDB requirement. It starts no cloud work. Normal account charges apply when you run work.
+This checks available agents, account limits and the RecursiveDB requirement. An empty key management list is normal for a limited key. It starts no cloud work. Normal account charges apply when you run work.
 
 Every cloud turn checks RecursiveDB automatically with no separate setup. To read lessons directly or suggest a correction, an active member needs personal database access and permission for that action. With an agent key, give the proposed wording to a member to submit.
 

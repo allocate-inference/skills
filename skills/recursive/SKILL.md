@@ -11,9 +11,9 @@ Preserve the user's goal, constraints, permissions and definition of done. Choos
 
 ## Connect once
 
-Keep `ALLOCATE_API_KEY` in a trusted host's secret store. Never ask for it in chat, print it or send it outside `https://api.allocate.network`. Keep the same identity and organization. Respect access and spending limits.
+Keep `ALLOCATE_API_KEY` in a trusted host's secret store. Never ask for it in chat, print it or send it outside `https://api.allocate.network`. Use an **API and models** key or a key for the intended agent. Keep the same identity, organization and spend cap. Database-only and workspace-restricted keys cannot start sessions.
 
-With Node 20+, run `node scripts/recursive.mjs targets` from this skill's directory. Confirm `recursiveDB.required` and a matching target. This sends no task. Without a shell, use the [HTTP reference](references/http.md) or a trusted backend. A chat-only host can hand off to [Allocate](https://allocate.network).
+With Node 20+, run `node scripts/recursive.mjs targets` from this skill's directory. Confirm `recursiveDB.required` and a matching target. This sends no task. An empty `/v1/keys` list says nothing about session access. Without a shell, use the [HTTP reference](references/http.md) or a trusted backend. A chat-only host can hand off to [Allocate](https://allocate.network).
 
 ## Delegate and follow
 

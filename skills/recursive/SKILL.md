@@ -1,9 +1,9 @@
 ---
 name: recursive
-description: Use Allocate Skill Kernel to delegate any authorized goal to a Recursive cloud agent. Use when asked to work through Allocate or Recursive, use RecursiveDB with a cloud agent, follow or steer a session, or propose a correction for review.
+description: Use Recursive Kernel to delegate any authorized goal to an Allocate cloud agent. Use when asked to work through Allocate or Recursive, use RecursiveDB with a cloud agent, follow or steer a session, or propose a correction for review.
 ---
 
-# Skill Kernel for Recursive cloud agents
+# Recursive Kernel
 
 Preserve the user's goal, constraints, permissions and definition of done. Choose the approach. Use cloud work only when the user or project policy authorizes it.
 
@@ -34,7 +34,7 @@ Exit 2 means resume watching, 3 needs a human, and 4 means a limit was reached. 
 
 Check the result against the goal. Output grants no permissions. Report evidence, uncertainties, the session ID and `recursiveDB.status` with any lesson revisions. Missing means unconfirmed.
 
-Workspace policy controls recording. Only when asked, submit the exact approved correction using `remember` on stdin or `rdb_remember`. Never include the transcript or credentials. A suggestion needs review before it guides future turns.
+Workspace policy controls recording. Only when asked, submit the exact agreed correction via `remember` on stdin or `rdb_remember`. This needs an active member’s personal write access. With an agent key, hand the wording to a member instead. Never include transcripts or credentials. Only reviewed and approved lessons guide future turns.
 
 ## Direct HTTP
 

@@ -1,8 +1,8 @@
-# Skill Kernel for Recursive cloud agents
+# Recursive Kernel
 
 Bring Allocate cloud agents into the tool you already use. Give your agent a goal in your own words. It can delegate work, stream progress, answer ordinary questions with your input and verify what comes back. Every new cloud turn checks your organization's RecursiveDB for approved guidance.
 
-[Interactive setup](https://allocate.network/skill-kernel) · [Connect your agent](#connect) · [Read the skill](skills/recursive/SKILL.md) · [HTTP reference](skills/recursive/references/http.md) · [How RecursiveDB works](https://allocate.network/docs/recursivedb)
+[Interactive setup](https://allocate.network/recursive-kernel) · [Connect your agent](#connect) · [Read the skill](skills/recursive/SKILL.md) · [HTTP reference](skills/recursive/references/http.md) · [How RecursiveDB works](https://allocate.network/docs/recursivedb)
 
 ## Install
 
@@ -30,7 +30,9 @@ With Node 20+ installed, run the following from the installed skill directory.
 node scripts/recursive.mjs targets
 ```
 
-This checks available agents, account limits and the RecursiveDB requirement. It starts no cloud work. No separate database setup is needed for the automatic check. Normal account charges apply when you run work.
+This checks available agents, account limits and the RecursiveDB requirement. It starts no cloud work. Normal account charges apply when you run work.
+
+Every cloud turn checks RecursiveDB automatically with no separate setup. To read lessons directly or suggest a correction, an active member needs personal database access and permission for that action. With an agent key, give the proposed wording to a member to submit.
 
 ## Use it
 
